@@ -1,0 +1,28 @@
+# Test your FastAPI endpoints
+
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/hello/Dewald
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/users/12345678?derp=foo&limit=100
+Accept: application/json
+
+###
+
+POST http://127.0.0.1:8000/users
+Content-Type: application/json
+
+{
+  "user_id": 15188800,
+  "name": "Foo",
+  "surname": "Bar",
+  "email": "foo@bar.com"
+}
+
+###

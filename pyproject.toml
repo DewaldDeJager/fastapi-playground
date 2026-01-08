@@ -1,0 +1,9 @@
+[project]
+name = "fastapi-playground"
+version = "0.1.0"
+description = "A playground project to learn more about FastAPI"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard-no-fastapi-cloud-cli]>=0.128.0",
+    "uvicorn>=0.40.0",
+]
